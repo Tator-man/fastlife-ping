@@ -1,1 +1,1 @@
-{"version": 269, "routine": "Confessionnal depouillement", "statut": "terminee", "heure": "2026-12-21T12:08:48+01:00", "motif": "", "v": 269, "t": "2026-12-21T11:08:48Z"}
+{"version": 270, "session": "test-bus", "attente": "livrable", "motif": "réponse déposée : retours/2026-12-21-1221-test-bus.reponse.md", "heure": "2026-12-21T12:20:56+01:00", "recents": [{"sujet": "test-bus", "attente": "livrable", "heure": "2026-12-21T12:20:54+01:00"}], "v": 270, "t": "2026-12-21T11:20:56Z"}
